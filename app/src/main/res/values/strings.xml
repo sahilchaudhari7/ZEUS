@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">ZEUS</string>
+    <string name="tagline">Rise of the Fallen.</string>
+    <string name="journal_reminder_title">ZEUS · Journal</string>
+    <string name="journal_reminder_text">Take a moment to write today\'s entry.</string>
+</resources>
