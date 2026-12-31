@@ -17,8 +17,8 @@ import androidx.compose.foundation.verticalScroll
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.rounded.CheckCircle
 import androidx.compose.material.icons.rounded.EditNote
-import androidx.compose.material.icons.rounded.Monitoring
 import androidx.compose.material.icons.rounded.Restaurant
+import androidx.compose.material.icons.rounded.ShowChart
 import androidx.compose.material.icons.rounded.StickyNote2
 import androidx.compose.material.icons.rounded.WaterDrop
 import androidx.compose.material3.Icon
@@ -54,7 +54,7 @@ fun HomeScreen(data: ZeusData, onOpen: (Screen) -> Unit) {
         HomeCard(Screen.Water, Icons.Rounded.WaterDrop, "Water", "$water / ${data.waterGoalMl} ml"),
         HomeCard(Screen.Journal, Icons.Rounded.EditNote, "Journal", if (hasJournal) "Entry written" else "Not written yet"),
         HomeCard(Screen.Notes, Icons.Rounded.StickyNote2, "Notes", "${data.notes.size} saved"),
-        HomeCard(Screen.Progress, Icons.Rounded.Monitoring, "Progress", "History & stats")
+        HomeCard(Screen.Progress, Icons.Rounded.ShowChart, "Progress", "History & stats")
     )
 
     Column(
